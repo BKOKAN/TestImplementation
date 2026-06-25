@@ -12,3 +12,10 @@ insert into role_user(application_user_id, role_id) values(1, 1);
 insert into role_user(application_user_id, role_id) values(2, 1);
 insert into role_user(application_user_id, role_id) values(2, 2);
 insert into role_user(application_user_id, role_id) values(3, 3);
+
+insert into hardware_type(id, tip)
+values (1,'CPU');
+
+insert into hardware(id,sifra,naziv,cijena,kolicina,hardware_type_id)
+values
+    (1,'CPU001','Ryzen 7',399.99,5,1);
